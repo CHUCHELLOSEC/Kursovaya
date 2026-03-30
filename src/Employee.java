@@ -8,7 +8,7 @@ public class Employee {
     private int salary;       // зарплата
 
     public Employee(String fullName, int department, int salary) {
-        this.id = ++counter;      // уникальный id
+        this.id = ++counter;      // уникальный id.
         this.fullName = fullName;
         this.department = department;
         this.salary = salary;
@@ -35,7 +35,7 @@ public class Employee {
         this.salary = salary;
     }
 
-    // equals только по зарплате (для бухгалтерского учёта)
+    // equals только по зарплате (для бухгалтерского учёта).
     @Override
     public boolean equals(Object obj) {
         if (this == obj) return true;
@@ -49,14 +49,14 @@ public class Employee {
         return Objects.hash(salary);
     }
 
-    // Полный вывод данных
+    // Полный вывод данных.
     @Override
     public String toString() {
         return String.format("ID: %d | ФИО: %s | Отдел: %d | Зарплата: %d",
                 id, fullName, department, salary);
     }
 
-    // Краткий вывод (ФИО + зарплата)
+    // Краткий вывод (ФИО + зарплата).
     public void printShortInfo() {
         System.out.printf("ФИО: %s | Зарплата: %d%n", fullName, salary);
     }

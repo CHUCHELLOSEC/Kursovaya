@@ -1,7 +1,7 @@
 public class EmployeeBook {
     private final Employee[] employees = new Employee[10];
 
-    // 1. Вывод всех сотрудников (не null)
+    // 1. Вывод всех сотрудников (не null).
     public void printAllEmployees() {
         System.out.println("\n=== Список всех сотрудников ===");
         for (Employee e : employees) {
@@ -11,7 +11,7 @@ public class EmployeeBook {
         }
     }
 
-    // 2. Среднее значение зарплат
+    // 2. Среднее значение зарплат.
     public double calculateAverageSalary() {
         int totalSalary = 0;
         int count = 0;
@@ -24,7 +24,7 @@ public class EmployeeBook {
         return count == 0 ? 0 : (double) totalSalary / count;
     }
 
-    // 3. Расчёт налогов по заданной схеме
+    // 3. Расчёт налогов по заданной схеме.
     public void calculateTax(String type) {
         double taxSum = 0;
         for (Employee e : employees) {
@@ -49,7 +49,7 @@ public class EmployeeBook {
         System.out.printf("Общая сумма налога (%s): %.2f%n", type.toUpperCase(), taxSum);
     }
 
-    // 4. Индексация зарплат сотрудников отдела
+    // 4. Индексация зарплат сотрудников отдела.
     public void indexSalaryByDepartment(int department, int percent) {
         System.out.printf("\nИндексация зарплат отдела %d на %d%%:%n", department, percent);
         for (Employee e : employees) {
@@ -66,7 +66,7 @@ public class EmployeeBook {
         }
     }
 
-    // 5. Найти первого сотрудника отдела с зарплатой выше wage
+    // 5. Найти первого сотрудника отдела с зарплатой выше wage.
     public void findFirstEmployeeAboveSalary(int department, int wage) {
         System.out.printf("\nПоиск первого сотрудника отдела %d с зарплатой выше %d:%n", department, wage);
         for (int i = 0; i < employees.length; i++) {
@@ -80,7 +80,7 @@ public class EmployeeBook {
         System.out.println("Сотрудник не найден.");
     }
 
-    // 6. Вывести первых employeeNumber сотрудников с зарплатой меньше wage
+    // 6. Вывести первых employeeNumber сотрудников с зарплатой меньше wage.
     public void printFirstEmployeesBelowWage(int wage, int employeeNumber) {
         System.out.printf("\nПервые %d сотрудников с зарплатой меньше %d:%n", employeeNumber, wage);
         int found = 0;
@@ -99,7 +99,7 @@ public class EmployeeBook {
         }
     }
 
-    // 7. Проверка наличия сотрудника (по зарплате)
+    // 7. Проверка наличия сотрудника (по зарплате).
     public boolean containsEmployee(Employee employee) {
         if (employee == null) return false;
         for (Employee e : employees) {
@@ -110,7 +110,7 @@ public class EmployeeBook {
         return false;
     }
 
-    // 8. Добавление сотрудника в первую свободную ячейку
+    // 8. Добавление сотрудника в первую свободную ячейку.
     public void addEmployee(Employee employee) {
         for (int i = 0; i < employees.length; i++) {
             if (employees[i] == null) {
@@ -123,7 +123,7 @@ public class EmployeeBook {
         System.out.println("Нет свободных мест для добавления сотрудника.");
     }
 
-    // 9. Поиск сотрудника по id
+    // 9. Поиск сотрудника по id.
     public Employee getEmployeeById(int id) {
         for (Employee e : employees) {
             if (e != null && e.getId() == id) {

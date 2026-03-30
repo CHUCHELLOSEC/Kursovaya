@@ -1,7 +1,7 @@
 void main() {
     EmployeeBook book = new EmployeeBook();
 
-    // 1. Добавляем 11 сотрудников (последний не добавится из-за нехватки места)
+    // 1. Добавляем 11 сотрудников (последний не добавится из-за нехватки места).
     IO.println("=== Заполнение EmployeeBook ===");
     for (int i = 1; i <= 11; i++) {
         Employee emp = new Employee(
@@ -12,24 +12,24 @@ void main() {
         book.addEmployee(emp);
     }
 
-    // 2. Вывод всех сотрудников
+    // 2. Вывод всех сотрудников.
     book.printAllEmployees();
 
-    // 3. Средняя зарплата
+    // 3. Средняя зарплата.
     System.out.printf("\nСредняя зарплата: %.2f%n", book.calculateAverageSalary());
 
-    // 4. Налоги
+    // 4. Налоги.
     book.calculateTax("PROPORTIONAL");
     book.calculateTax("PROGRESSIVE");
 
-    // 5. Индексация зарплат отдела 3 на 10%
+    // 5. Индексация зарплат отдела 3 на 10%.
     book.indexSalaryByDepartment(3, 10);
     book.printAllEmployees(); // проверим изменения
 
-    // 6. Поиск первого сотрудника в отделе 2 с зарплатой > 200
+    // 6. Поиск первого сотрудника в отделе 2 с зарплатой > 200.
     book.findFirstEmployeeAboveSalary(2, 200);
 
-    // 7. Вывод первых 3 сотрудников с зарплатой < 250
+    // 7. Вывод первых 3 сотрудников с зарплатой < 250.
     book.printFirstEmployeesBelowWage(250, 3);
 
     // 8. Проверка containsEmployee (по зарплате)
@@ -39,7 +39,7 @@ void main() {
     IO.println("Сотрудник с зарплатой 380: " + book.containsEmployee(testEmployee1));
     IO.println("Сотрудник с зарплатой 999: " + book.containsEmployee(testEmployee2));
 
-    // 9. Поиск по id
+    // 9. Поиск по id.
     IO.println("\n=== Поиск сотрудника по id ===");
     Employee found = book.getEmployeeById(5);
     if (found != null) {
